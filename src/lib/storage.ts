@@ -1,13 +1,19 @@
+import type { Phrase } from "../types";
+import { createEmptyProgress, sanitizeProgress, type ProgressState } from "./scheduler";
+
 export type Settings = {
   voiceURI?: string;
   rate: number;
   dismissedNoVoiceBanner?: boolean;
+  playAudioOnReveal: boolean;
 };
 
 export const SETTINGS_KEY = "nichiPhrase.v1.settings";
+export const PROGRESS_KEY = "jpt.v1.progress";
 export const DEFAULT_SETTINGS: Settings = {
   rate: 0.85,
   dismissedNoVoiceBanner: false,
+  playAudioOnReveal: true,
 };
 
 const clampRate = (rate: unknown) => {
@@ -30,6 +36,10 @@ export function loadSettings(): Settings {
       voiceURI: typeof parsed.voiceURI === "string" ? parsed.voiceURI : undefined,
       rate: clampRate(parsed.rate),
       dismissedNoVoiceBanner: Boolean(parsed.dismissedNoVoiceBanner),
+      playAudioOnReveal:
+        typeof parsed.playAudioOnReveal === "boolean"
+          ? parsed.playAudioOnReveal
+          : DEFAULT_SETTINGS.playAudioOnReveal,
     };
   } catch {
     return DEFAULT_SETTINGS;
@@ -44,4 +54,32 @@ export function saveSettings(settings: Settings) {
       rate: clampRate(settings.rate),
     }),
   );
+}
+
+export function loadProgress(phrases: Phrase[]): ProgressState {
+  try {
+    const raw = window.localStorage.getItem(PROGRESS_KEY);
+    const validPhraseIds = new Set(phrases.map((phrase) => phrase.id));
+
+    if (!raw) {
+      return createEmptyProgress();
+    }
+
+    return sanitizeProgress(JSON.parse(raw), validPhraseIds);
+  } catch {
+    return createEmptyProgress();
+  }
+}
+
+export function saveProgress(progress: ProgressState) {
+  window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+}
+
+export function parseProgressImport(raw: string, phrases: Phrase[]) {
+  const validPhraseIds = new Set(phrases.map((phrase) => phrase.id));
+  return sanitizeProgress(JSON.parse(raw), validPhraseIds);
+}
+
+export function clearProgress() {
+  window.localStorage.removeItem(PROGRESS_KEY);
 }

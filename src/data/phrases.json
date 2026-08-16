@@ -83,15 +83,6 @@
     "note": "A set phrase used when starting a relationship, introduction, or collaboration."
   },
   {
-    "id": "meet-003",
-    "category": "Meeting people",
-    "en": "I am Lance",
-    "ja": "ランスです",
-    "kana": "ランスです",
-    "romaji": "Ransu desu",
-    "register": "polite"
-  },
-  {
     "id": "meet-004",
     "category": "Meeting people",
     "en": "I am from Singapore",
@@ -352,5 +343,185 @@
     "kana": "たすけてください",
     "romaji": "tasukete kudasai",
     "register": "polite"
+  },
+  {
+    "id": "travel-001",
+    "category": "Travel basics",
+    "en": "Is there Wi-Fi?",
+    "ja": "Wi-Fiはありますか",
+    "kana": "ワイファイはありますか",
+    "romaji": "wai fai wa arimasu ka",
+    "register": "polite"
+  },
+  {
+    "id": "travel-002",
+    "category": "Travel basics",
+    "en": "Where is the restroom?",
+    "ja": "トイレはどこですか",
+    "kana": "トイレはどこですか",
+    "romaji": "toire wa doko desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "travel-003",
+    "category": "Travel basics",
+    "en": "I have a reservation.",
+    "ja": "予約しています",
+    "kana": "よやくしています",
+    "romaji": "yoyaku shiteimasu",
+    "register": "polite"
+  },
+  {
+    "id": "travel-004",
+    "category": "Travel basics",
+    "en": "I do not have a reservation.",
+    "ja": "予約していません",
+    "kana": "よやくしていません",
+    "romaji": "yoyaku shiteimasen",
+    "register": "polite"
+  },
+  {
+    "id": "travel-005",
+    "category": "Travel basics",
+    "en": "Please take me here.",
+    "ja": "ここまでお願いします",
+    "kana": "ここまでおねがいします",
+    "romaji": "koko made onegaishimasu",
+    "register": "polite"
+  },
+  {
+    "id": "travel-006",
+    "category": "Travel basics",
+    "en": "Is this train going to Tokyo?",
+    "ja": "この電車は東京に行きますか",
+    "kana": "このでんしゃはとうきょうにいきますか",
+    "romaji": "kono densha wa Toukyou ni ikimasu ka",
+    "register": "polite"
+  },
+  {
+    "id": "direction-001",
+    "category": "Directions",
+    "en": "Where should I go?",
+    "ja": "どこに行けばいいですか",
+    "kana": "どこにいけばいいですか",
+    "romaji": "doko ni ikeba ii desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "direction-002",
+    "category": "Directions",
+    "en": "I am lost.",
+    "ja": "道に迷いました",
+    "kana": "みちにまよいました",
+    "romaji": "michi ni mayoimashita",
+    "register": "polite"
+  },
+  {
+    "id": "food-001",
+    "category": "Food and restaurants",
+    "en": "Can I pay by card?",
+    "ja": "カードで払えますか",
+    "kana": "カードではらえますか",
+    "romaji": "kaado de haraemasu ka",
+    "register": "polite"
+  },
+  {
+    "id": "food-002",
+    "category": "Food and restaurants",
+    "en": "Can I have water?",
+    "ja": "お水をください",
+    "kana": "おみずをください",
+    "romaji": "o-mizu o kudasai",
+    "register": "polite"
+  },
+  {
+    "id": "food-003",
+    "category": "Food and restaurants",
+    "en": "I would like this.",
+    "ja": "これにします",
+    "kana": "これにします",
+    "romaji": "kore ni shimasu",
+    "register": "polite"
+  },
+  {
+    "id": "food-004",
+    "category": "Food and restaurants",
+    "en": "Do you have a menu in English?",
+    "ja": "英語のメニューはありますか",
+    "kana": "えいごのメニューはありますか",
+    "romaji": "eigo no menyuu wa arimasu ka",
+    "register": "polite"
+  },
+  {
+    "id": "food-005",
+    "category": "Food and restaurants",
+    "en": "What do you recommend?",
+    "ja": "おすすめは何ですか",
+    "kana": "おすすめはなんですか",
+    "romaji": "osusume wa nan desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "food-006",
+    "category": "Food and restaurants",
+    "en": "I am vegetarian.",
+    "ja": "ベジタリアンです",
+    "kana": "ベジタリアンです",
+    "romaji": "bejitarian desu",
+    "register": "polite"
+  },
+  {
+    "id": "food-007",
+    "category": "Food and restaurants",
+    "en": "I have an allergy.",
+    "ja": "アレルギーがあります",
+    "kana": "アレルギーがあります",
+    "romaji": "arerugii ga arimasu",
+    "register": "polite"
+  },
+  {
+    "id": "confirm-001",
+    "category": "Confirmations",
+    "en": "That is okay.",
+    "ja": "大丈夫です",
+    "kana": "だいじょうぶです",
+    "romaji": "daijoubu desu",
+    "register": "polite"
+  },
+  {
+    "id": "confirm-002",
+    "category": "Confirmations",
+    "en": "No problem.",
+    "ja": "問題ありません",
+    "kana": "もんだいありません",
+    "romaji": "mondai arimasen",
+    "register": "polite"
+  },
+  {
+    "id": "confirm-003",
+    "category": "Confirmations",
+    "en": "Just a moment, please.",
+    "ja": "少し待ってください",
+    "kana": "すこしまってください",
+    "romaji": "sukoshi matte kudasai",
+    "register": "polite"
+  },
+  {
+    "id": "confirm-004",
+    "category": "Confirmations",
+    "en": "Can you write it down?",
+    "ja": "書いてもらえますか",
+    "kana": "かいてもらえますか",
+    "romaji": "kaite moraemasu ka",
+    "register": "polite"
+  },
+  {
+    "id": "small-001",
+    "category": "Small talk",
+    "en": "See you tomorrow.",
+    "ja": "また明日",
+    "kana": "またあした",
+    "romaji": "mata ashita",
+    "register": "casual"
   }
 ]

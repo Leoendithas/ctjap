@@ -1,7 +1,7 @@
 import fs from "node:fs";
 
 const phrases = JSON.parse(fs.readFileSync("src/data/phrases.json", "utf8"));
-const requiredFields = ["id", "category", "en", "ja", "romaji"];
+const requiredFields = ["id", "category", "en", "ja", "kana", "romaji", "register"];
 const ids = new Set();
 const errors = [];
 
@@ -20,6 +20,10 @@ if (!Array.isArray(phrases)) {
         errors.push(`Duplicate phrase id: ${phrase.id}`);
       }
       ids.add(phrase.id);
+    }
+
+    if (phrase.en === "I am Lance" || phrase.ja === "ランスです") {
+      errors.push("The removed phrase \"I am Lance\" is still present");
     }
   });
 }
