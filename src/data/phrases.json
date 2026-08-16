@@ -1,0 +1,356 @@
+[
+  {
+    "id": "greet-001",
+    "category": "Greetings",
+    "en": "Good morning",
+    "ja": "おはようございます",
+    "kana": "おはようございます",
+    "romaji": "ohayou gozaimasu",
+    "register": "polite",
+    "note": "Drop gozaimasu with close friends."
+  },
+  {
+    "id": "greet-002",
+    "category": "Greetings",
+    "en": "Hello / Good afternoon",
+    "ja": "こんにちは",
+    "kana": "こんにちは",
+    "romaji": "konnichiwa",
+    "register": "neutral"
+  },
+  {
+    "id": "greet-003",
+    "category": "Greetings",
+    "en": "Good evening",
+    "ja": "こんばんは",
+    "kana": "こんばんは",
+    "romaji": "konbanwa",
+    "register": "neutral"
+  },
+  {
+    "id": "greet-004",
+    "category": "Greetings",
+    "en": "Good night",
+    "ja": "おやすみなさい",
+    "kana": "おやすみなさい",
+    "romaji": "oyasuminasai",
+    "register": "polite"
+  },
+  {
+    "id": "greet-005",
+    "category": "Greetings",
+    "en": "See you later",
+    "ja": "じゃあ、また",
+    "kana": "じゃあ、また",
+    "romaji": "jaa, mata",
+    "register": "casual"
+  },
+  {
+    "id": "greet-006",
+    "category": "Greetings",
+    "en": "Goodbye (formal, long parting)",
+    "ja": "さようなら",
+    "kana": "さようなら",
+    "romaji": "sayounara",
+    "register": "formal"
+  },
+  {
+    "id": "greet-007",
+    "category": "Greetings",
+    "en": "Long time no see",
+    "ja": "お久しぶりです",
+    "kana": "おひさしぶりです",
+    "romaji": "o-hisashiburi desu",
+    "register": "polite"
+  },
+  {
+    "id": "meet-001",
+    "category": "Meeting people",
+    "en": "Nice to meet you",
+    "ja": "はじめまして",
+    "kana": "はじめまして",
+    "romaji": "hajimemashite",
+    "register": "neutral"
+  },
+  {
+    "id": "meet-002",
+    "category": "Meeting people",
+    "en": "Please treat me kindly (said on first meeting)",
+    "ja": "よろしくお願いします",
+    "kana": "よろしくおねがいします",
+    "romaji": "yoroshiku onegaishimasu",
+    "register": "polite",
+    "note": "A set phrase used when starting a relationship, introduction, or collaboration."
+  },
+  {
+    "id": "meet-003",
+    "category": "Meeting people",
+    "en": "I am Lance",
+    "ja": "ランスです",
+    "kana": "ランスです",
+    "romaji": "Ransu desu",
+    "register": "polite"
+  },
+  {
+    "id": "meet-004",
+    "category": "Meeting people",
+    "en": "I am from Singapore",
+    "ja": "シンガポールから来ました",
+    "kana": "シンガポールからきました",
+    "romaji": "Shingapooru kara kimashita",
+    "register": "polite"
+  },
+  {
+    "id": "meet-005",
+    "category": "Meeting people",
+    "en": "What is your name?",
+    "ja": "お名前は何ですか",
+    "kana": "おなまえはなんですか",
+    "romaji": "o-namae wa nan desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "how-001",
+    "category": "How are you",
+    "en": "How are you?",
+    "ja": "お元気ですか",
+    "kana": "おげんきですか",
+    "romaji": "o-genki desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "how-002",
+    "category": "How are you",
+    "en": "I am well, thank you",
+    "ja": "元気です、ありがとうございます",
+    "kana": "げんきです、ありがとうございます",
+    "romaji": "genki desu, arigatou gozaimasu",
+    "register": "polite"
+  },
+  {
+    "id": "how-003",
+    "category": "How are you",
+    "en": "How is it going? (casual)",
+    "ja": "調子はどう",
+    "kana": "ちょうしはどう",
+    "romaji": "choushi wa dou",
+    "register": "casual"
+  },
+  {
+    "id": "how-004",
+    "category": "How are you",
+    "en": "Not bad",
+    "ja": "まあまあです",
+    "kana": "まあまあです",
+    "romaji": "maa maa desu",
+    "register": "polite"
+  },
+  {
+    "id": "how-005",
+    "category": "How are you",
+    "en": "I am a little tired",
+    "ja": "ちょっと疲れました",
+    "kana": "ちょっとつかれました",
+    "romaji": "chotto tsukaremashita",
+    "register": "polite"
+  },
+  {
+    "id": "polite-001",
+    "category": "Politeness",
+    "en": "Thank you",
+    "ja": "ありがとうございます",
+    "kana": "ありがとうございます",
+    "romaji": "arigatou gozaimasu",
+    "register": "polite"
+  },
+  {
+    "id": "polite-002",
+    "category": "Politeness",
+    "en": "You are welcome",
+    "ja": "どういたしまして",
+    "kana": "どういたしまして",
+    "romaji": "dou itashimashite",
+    "register": "polite"
+  },
+  {
+    "id": "polite-003",
+    "category": "Politeness",
+    "en": "Excuse me / Sorry (getting attention)",
+    "ja": "すみません",
+    "kana": "すみません",
+    "romaji": "sumimasen",
+    "register": "polite",
+    "note": "Useful for getting attention, apologizing lightly, or moving through a crowd."
+  },
+  {
+    "id": "polite-004",
+    "category": "Politeness",
+    "en": "I am sorry",
+    "ja": "ごめんなさい",
+    "kana": "ごめんなさい",
+    "romaji": "gomen nasai",
+    "register": "polite"
+  },
+  {
+    "id": "polite-005",
+    "category": "Politeness",
+    "en": "Please (when requesting)",
+    "ja": "お願いします",
+    "kana": "おねがいします",
+    "romaji": "onegaishimasu",
+    "register": "polite"
+  },
+  {
+    "id": "polite-006",
+    "category": "Politeness",
+    "en": "Here you go / Go ahead",
+    "ja": "どうぞ",
+    "kana": "どうぞ",
+    "romaji": "douzo",
+    "register": "polite"
+  },
+  {
+    "id": "conv-001",
+    "category": "Getting by in conversation",
+    "en": "I do not speak Japanese well",
+    "ja": "日本語があまり話せません",
+    "kana": "にほんごがあまりはなせません",
+    "romaji": "nihongo ga amari hanasemasen",
+    "register": "polite"
+  },
+  {
+    "id": "conv-002",
+    "category": "Getting by in conversation",
+    "en": "Do you speak English?",
+    "ja": "英語を話せますか",
+    "kana": "えいごをはなせますか",
+    "romaji": "eigo o hanasemasu ka",
+    "register": "polite"
+  },
+  {
+    "id": "conv-003",
+    "category": "Getting by in conversation",
+    "en": "One more time, please",
+    "ja": "もう一度お願いします",
+    "kana": "もういちどおねがいします",
+    "romaji": "mou ichido onegaishimasu",
+    "register": "polite"
+  },
+  {
+    "id": "conv-004",
+    "category": "Getting by in conversation",
+    "en": "Please speak slowly",
+    "ja": "ゆっくり話してください",
+    "kana": "ゆっくりはなしてください",
+    "romaji": "yukkuri hanashite kudasai",
+    "register": "polite"
+  },
+  {
+    "id": "conv-005",
+    "category": "Getting by in conversation",
+    "en": "I understand",
+    "ja": "わかりました",
+    "kana": "わかりました",
+    "romaji": "wakarimashita",
+    "register": "polite"
+  },
+  {
+    "id": "conv-006",
+    "category": "Getting by in conversation",
+    "en": "I do not understand",
+    "ja": "わかりません",
+    "kana": "わかりません",
+    "romaji": "wakarimasen",
+    "register": "polite"
+  },
+  {
+    "id": "conv-007",
+    "category": "Getting by in conversation",
+    "en": "Yes",
+    "ja": "はい",
+    "kana": "はい",
+    "romaji": "hai",
+    "register": "neutral"
+  },
+  {
+    "id": "conv-008",
+    "category": "Getting by in conversation",
+    "en": "No",
+    "ja": "いいえ",
+    "kana": "いいえ",
+    "romaji": "iie",
+    "register": "neutral"
+  },
+  {
+    "id": "shop-001",
+    "category": "Ordering and shopping",
+    "en": "This one, please",
+    "ja": "これをお願いします",
+    "kana": "これをおねがいします",
+    "romaji": "kore o onegaishimasu",
+    "register": "polite"
+  },
+  {
+    "id": "shop-002",
+    "category": "Ordering and shopping",
+    "en": "One coffee, please",
+    "ja": "コーヒーを一つお願いします",
+    "kana": "コーヒーをひとつおねがいします",
+    "romaji": "koohii o hitotsu onegaishimasu",
+    "register": "polite"
+  },
+  {
+    "id": "shop-003",
+    "category": "Ordering and shopping",
+    "en": "How much is it?",
+    "ja": "いくらですか",
+    "kana": "いくらですか",
+    "romaji": "ikura desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "shop-004",
+    "category": "Ordering and shopping",
+    "en": "The bill, please",
+    "ja": "お会計お願いします",
+    "kana": "おかいけいおねがいします",
+    "romaji": "o-kaikei onegaishimasu",
+    "register": "polite"
+  },
+  {
+    "id": "shop-005",
+    "category": "Ordering and shopping",
+    "en": "It is delicious",
+    "ja": "おいしいです",
+    "kana": "おいしいです",
+    "romaji": "oishii desu",
+    "register": "polite"
+  },
+  {
+    "id": "out-001",
+    "category": "Out and about",
+    "en": "Where is the station?",
+    "ja": "駅はどこですか",
+    "kana": "えきはどこですか",
+    "romaji": "eki wa doko desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "out-002",
+    "category": "Out and about",
+    "en": "Is it alright? / Are you okay?",
+    "ja": "大丈夫ですか",
+    "kana": "だいじょうぶですか",
+    "romaji": "daijoubu desu ka",
+    "register": "polite"
+  },
+  {
+    "id": "out-003",
+    "category": "Out and about",
+    "en": "Please help me",
+    "ja": "助けてください",
+    "kana": "たすけてください",
+    "romaji": "tasukete kudasai",
+    "register": "polite"
+  }
+]

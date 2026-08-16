@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Nichi Phrase icon">
+  <rect width="512" height="512" rx="112" fill="#fffaf1"/>
+  <circle cx="256" cy="196" r="118" fill="#f97316"/>
+  <path fill="#202124" d="M138 332c0-20 16-36 36-36h164c20 0 36 16 36 36v21c0 20-16 36-36 36H174c-20 0-36-16-36-36z"/>
+  <path fill="#fffaf1" d="M194 320h26v45h-26zm50 0h24v45h-24zm48 0h26v45h-26z"/>
+</svg>
