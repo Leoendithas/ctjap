@@ -51,12 +51,6 @@ export default function App() {
     saveProgress(progress);
   }, [progress]);
 
-  useEffect(() => {
-    if (!settings.voiceURI && selectedVoice) {
-      setSettings((current) => ({ ...current, voiceURI: selectedVoice.voiceURI }));
-    }
-  }, [selectedVoice, settings.voiceURI]);
-
   const noJapaneseVoice = voicesLoaded && (!supported || japaneseVoices.length === 0);
   const showVoiceBanner = noJapaneseVoice && !settings.dismissedNoVoiceBanner;
   const canSpeak = Boolean(selectedVoice);

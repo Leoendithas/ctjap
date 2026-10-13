@@ -55,6 +55,7 @@ export function pickJapaneseVoice(
 ) {
   return (
     japaneseVoices.find((voice) => voice.voiceURI === savedVoiceURI) ??
+    japaneseVoices.find((voice) => /google/i.test(voice.name)) ??
     japaneseVoices.find((voice) => voice.default) ??
     japaneseVoices[0]
   );

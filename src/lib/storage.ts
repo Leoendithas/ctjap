@@ -11,7 +11,7 @@ export type Settings = {
 export const SETTINGS_KEY = "nichiPhrase.v1.settings";
 export const PROGRESS_KEY = "jpt.v1.progress";
 export const DEFAULT_SETTINGS: Settings = {
-  rate: 0.85,
+  rate: 1,
   dismissedNoVoiceBanner: false,
   playAudioOnReveal: true,
 };
